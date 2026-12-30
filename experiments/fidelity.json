@@ -1,0 +1,164 @@
+{
+  "s1-128": {
+    "input_tokens": 128,
+    "positions": 127,
+    "bf16_nll": 0.9283258789920205,
+    "int8_nll": 0.9283258789920205,
+    "nll_delta": 0.0,
+    "p95_abs_logprob_delta": 0.0,
+    "top1_matches": 127
+  },
+  "s1-896": {
+    "input_tokens": 896,
+    "positions": 895,
+    "bf16_nll": 1.2157096857022436,
+    "int8_nll": 1.2157096783744519,
+    "nll_delta": -7.3277916988181005e-09,
+    "p95_abs_logprob_delta": 0.0,
+    "top1_matches": 895
+  },
+  "s1-1023": {
+    "input_tokens": 1023,
+    "positions": 1022,
+    "bf16_nll": 1.1553438754315957,
+    "int8_nll": 1.1553438693789102,
+    "nll_delta": -6.0526854604657616e-09,
+    "p95_abs_logprob_delta": 0.0,
+    "top1_matches": 1022
+  },
+  "s1-1024": {
+    "input_tokens": 1024,
+    "positions": 1023,
+    "bf16_nll": 1.1542181432700072,
+    "int8_nll": 1.16471797592249,
+    "nll_delta": 0.01049983265248265,
+    "p95_abs_logprob_delta": 0.4247431755065918,
+    "top1_matches": 1002
+  },
+  "s1-1025": {
+    "input_tokens": 1025,
+    "positions": 1024,
+    "bf16_nll": 1.1551039868545097,
+    "int8_nll": 1.165824566126132,
+    "nll_delta": 0.010720579271622066,
+    "p95_abs_logprob_delta": 0.4247431755065918,
+    "top1_matches": 1003
+  },
+  "s1-1537": {
+    "input_tokens": 1537,
+    "positions": 1536,
+    "bf16_nll": 1.1305660749813755,
+    "int8_nll": 1.14190136158302,
+    "nll_delta": 0.011335286601644437,
+    "p95_abs_logprob_delta": 0.3860912322998047,
+    "top1_matches": 1501
+  },
+  "s1-2048": {
+    "input_tokens": 2048,
+    "positions": 2047,
+    "bf16_nll": 1.1215590615667141,
+    "int8_nll": 1.130502635923946,
+    "nll_delta": 0.008943574357231712,
+    "p95_abs_logprob_delta": 0.3711283206939697,
+    "top1_matches": 1995
+  },
+  "s1-3073": {
+    "input_tokens": 3073,
+    "positions": 3072,
+    "bf16_nll": 1.1108567614821419,
+    "int8_nll": 1.123207408251845,
+    "nll_delta": 0.012350646769703174,
+    "p95_abs_logprob_delta": 0.3710002899169922,
+    "top1_matches": 2981
+  },
+  "s1-4096": {
+    "input_tokens": 4096,
+    "positions": 4095,
+    "bf16_nll": 1.084905221899569,
+    "int8_nll": 1.0952908364640503,
+    "nll_delta": 0.010385614564481296,
+    "p95_abs_logprob_delta": 0.34972167015075684,
+    "top1_matches": 3976
+  },
+  "s2-128": {
+    "input_tokens": 128,
+    "positions": 127,
+    "bf16_nll": 0.7422478506863448,
+    "int8_nll": 0.7422478506863448,
+    "nll_delta": 0.0,
+    "p95_abs_logprob_delta": 0.0,
+    "top1_matches": 127
+  },
+  "s2-896": {
+    "input_tokens": 896,
+    "positions": 895,
+    "bf16_nll": 1.094148040707606,
+    "int8_nll": 1.0941477372899953,
+    "nll_delta": -3.034176107225471e-07,
+    "p95_abs_logprob_delta": 0.0,
+    "top1_matches": 895
+  },
+  "s2-1023": {
+    "input_tokens": 1023,
+    "positions": 1022,
+    "bf16_nll": 1.0721708035624533,
+    "int8_nll": 1.0721705446146814,
+    "nll_delta": -2.589477718226364e-07,
+    "p95_abs_logprob_delta": 0.0,
+    "top1_matches": 1022
+  },
+  "s2-1024": {
+    "input_tokens": 1024,
+    "positions": 1023,
+    "bf16_nll": 1.070192906772926,
+    "int8_nll": 1.065968044465884,
+    "nll_delta": -0.004224862307042167,
+    "p95_abs_logprob_delta": 0.39452695846557617,
+    "top1_matches": 987
+  },
+  "s2-1025": {
+    "input_tokens": 1025,
+    "positions": 1024,
+    "bf16_nll": 1.069147809667248,
+    "int8_nll": 1.0649270676144267,
+    "nll_delta": -0.004220742052821386,
+    "p95_abs_logprob_delta": 0.39452695846557617,
+    "top1_matches": 988
+  },
+  "s2-1537": {
+    "input_tokens": 1537,
+    "positions": 1536,
+    "bf16_nll": 1.1731083805184037,
+    "int8_nll": 1.173629497259758,
+    "nll_delta": 0.0005211167413543735,
+    "p95_abs_logprob_delta": 0.4113788604736328,
+    "top1_matches": 1479
+  },
+  "s2-2048": {
+    "input_tokens": 2048,
+    "positions": 2047,
+    "bf16_nll": 1.1621241003015883,
+    "int8_nll": 1.1648339585641383,
+    "nll_delta": 0.002709858262550221,
+    "p95_abs_logprob_delta": 0.41129159927368164,
+    "top1_matches": 1974
+  },
+  "s2-3073": {
+    "input_tokens": 3073,
+    "positions": 3072,
+    "bf16_nll": 1.0158914032793795,
+    "int8_nll": 1.0201115152523648,
+    "nll_delta": 0.004220111972985103,
+    "p95_abs_logprob_delta": 0.37595081329345703,
+    "top1_matches": 2977
+  },
+  "s2-4096": {
+    "input_tokens": 4096,
+    "positions": 4095,
+    "bf16_nll": 1.0000805387995024,
+    "int8_nll": 1.002970281177451,
+    "nll_delta": 0.0028897423779486947,
+    "p95_abs_logprob_delta": 0.3682422637939453,
+    "top1_matches": 3965
+  }
+}
