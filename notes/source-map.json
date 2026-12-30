@@ -1,0 +1,508 @@
+[
+  {
+    "path": "vllm-plugin-FL/vllm_fl/ops/prefill_attention.py",
+    "sha256": "36e194aa1c19a09d5861597958691d79271f5f750ac44bc67d943d7807c5523b",
+    "symbols": [
+      {
+        "line": 20,
+        "text": "def _supports(p):"
+      },
+      {
+        "line": 73,
+        "text": "def optimized_unified_attention(*args, **kwargs):"
+      },
+      {
+        "line": 89,
+        "text": "class _V5DecodeLaunch:"
+      },
+      {
+        "line": 135,
+        "text": "def install_prefill_attention():"
+      }
+    ]
+  },
+  {
+    "path": "vllm-plugin-FL/vllm_fl/ops/prefill_gqa_kernel.py",
+    "sha256": "dc43620792b938b4cda4e92981bc6bf4ae5f63af6729ae4a0df1678801c35bce",
+    "symbols": [
+      {
+        "line": 11,
+        "text": "LONG_QUERY_MIN = 1024"
+      },
+      {
+        "line": 18,
+        "text": "def _paged_step(Q, K, V, BT, M, L, ACC, POS, ND, NT, j,"
+      },
+      {
+        "line": 57,
+        "text": "def paged_gqa_prefill_kernel(Q, K, V, O, BT, CU, SEQ,"
+      },
+      {
+        "line": 126,
+        "text": "def _launch(q, k, v, out, cu, seq, table, query_tile, query_group=0, *, token_kv_limit=0):"
+      },
+      {
+        "line": 151,
+        "text": "def token_reduce(O, CU, SEQ, M_IN, L_IN, A_IN, OS0: tl.constexpr, OS1: tl.constexpr,"
+      },
+      {
+        "line": 178,
+        "text": "def decode_page_partials(Q, K, V, CU, SEQ, BT, PARTIAL, MAXIMA, SUMS, SCALE,"
+      },
+      {
+        "line": 213,
+        "text": "if length >= 8192:"
+      },
+      {
+        "line": 223,
+        "text": "for page in tl.range(page_begin, full_end, loop_unroll_factor=4):"
+      },
+      {
+        "line": 255,
+        "text": "for page in tl.range(page_begin, full_end, loop_unroll_factor=4):"
+      },
+      {
+        "line": 287,
+        "text": "TOKEN_KV_MIN = 4096"
+      },
+      {
+        "line": 291,
+        "text": "def _run_segmented_tokens(q, k, v, out, cu, seq, table):"
+      },
+      {
+        "line": 307,
+        "text": "def launch_decode_full_pages(params):"
+      },
+      {
+        "line": 319,
+        "text": "def run_prefill_gqa(q, k, v, out, cu, seq, table, max_query=0):"
+      }
+    ]
+  },
+  {
+    "path": "FlagGems/src/flag_gems/runtime/backend/_metax/ops/mm.py",
+    "sha256": "329a1bba88b4103dbf92539b41394269983bf85812566ec4a843d633b1747f80",
+    "symbols": [
+      {
+        "line": 36,
+        "text": "def _prune_mm_dense_configs(configs, named_args, transposed_b=False, **kwargs):"
+      },
+      {
+        "line": 70,
+        "text": "if M >= 1024 and N >= 128:"
+      },
+      {
+        "line": 93,
+        "text": "def _metax_mm_m_bucket(m: int) -> int:"
+      },
+      {
+        "line": 107,
+        "text": "if m < 1024:"
+      },
+      {
+        "line": 158,
+        "text": "def mm_kernel("
+      },
+      {
+        "line": 288,
+        "text": "def mm_kernel_nn("
+      },
+      {
+        "line": 370,
+        "text": "def mm_kernel_nt("
+      },
+      {
+        "line": 434,
+        "text": "def _prune_gemv_configs(configs, named_args, **kwargs):"
+      },
+      {
+        "line": 454,
+        "text": "def gemv_kernel("
+      },
+      {
+        "line": 486,
+        "text": "def gemv_mm(a, b, c, M, K):"
+      },
+      {
+        "line": 512,
+        "text": "def gemv_kernel_k_parallel_partial("
+      },
+      {
+        "line": 552,
+        "text": "def gemv_kernel_k_parallel_reduce("
+      },
+      {
+        "line": 581,
+        "text": "def _floor_power_of_two(value):"
+      },
+      {
+        "line": 587,
+        "text": "def _ceil_power_of_two(value):"
+      },
+      {
+        "line": 593,
+        "text": "def _gemv_k_parallel_split_k(M, K):"
+      },
+      {
+        "line": 612,
+        "text": "def gemv_mm_k_parallel(a, b, c, M, K):"
+      },
+      {
+        "line": 646,
+        "text": "def _reset_splitk_output(args, reset_only=False):"
+      },
+      {
+        "line": 651,
+        "text": "def _splitk_b_is_transposed(named_args):"
+      },
+      {
+        "line": 655,
+        "text": "def _splitk_nt_config_aborts(config, transposed_b):"
+      },
+      {
+        "line": 669,
+        "text": "def _prune_mm_splitk_two_step_configs(configs, named_args, **kwargs):"
+      },
+      {
+        "line": 694,
+        "text": "def mm_kernel_splitk("
+      },
+      {
+        "line": 747,
+        "text": "def splitk_mm(a, b, c, M, N, K):"
+      },
+      {
+        "line": 781,
+        "text": "def mm_kernel_splitk_partial("
+      },
+      {
+        "line": 834,
+        "text": "def mm_kernel_splitk_reduce("
+      },
+      {
+        "line": 867,
+        "text": "def _two_step_tile_candidates():"
+      },
+      {
+        "line": 893,
+        "text": "def _two_step_reference_tile(N):"
+      },
+      {
+        "line": 909,
+        "text": "def _two_step_split_k(M, N, K):"
+      },
+      {
+        "line": 936,
+        "text": "def _launch_splitk_mm_two_step(a, b, c, M, N, K, split_k):"
+      },
+      {
+        "line": 973,
+        "text": "def splitk_mm_two_step(a, b, c, M, N, K, split_k=None):"
+      },
+      {
+        "line": 982,
+        "text": "def get_higher_dtype(a, b):"
+      },
+      {
+        "line": 996,
+        "text": "def general_mm(a, b, c, M, N, K):"
+      },
+      {
+        "line": 1021,
+        "text": "def general_mm_nn(a, b, c, M, N, K):"
+      },
+      {
+        "line": 1038,
+        "text": "def general_mm_nt(a, b, c, M, N, K):"
+      },
+      {
+        "line": 1056,
+        "text": "def _dense_output_tile_candidates():"
+      },
+      {
+        "line": 1080,
+        "text": "def _max_general_mm_programs(M, N):"
+      },
+      {
+        "line": 1091,
+        "text": "def splitk_mm_scenario(M, N, K):"
+      },
+      {
+        "line": 1107,
+        "text": "def _splitk_mm_two_step_scenario(M, N, K):"
+      },
+      {
+        "line": 1140,
+        "text": "def _gemv_k_parallel_scenario(M, K):"
+      },
+      {
+        "line": 1144,
+        "text": "def nn_mm_scenario(a, b, c, M, N, K):"
+      },
+      {
+        "line": 1164,
+        "text": "def nt_mm_scenario(a, b, c, M, N, K):"
+      },
+      {
+        "line": 1184,
+        "text": "def _select_two_step_split_k(M, N, K):"
+      },
+      {
+        "line": 1191,
+        "text": "def mm(a, b):"
+      },
+      {
+        "line": 1223,
+        "text": "def mm_out(a, b, *, out):"
+      },
+      {
+        "line": 1254,
+        "text": "def _c500_blocked_nt("
+      },
+      {
+        "line": 1320,
+        "text": "def _c500_padded_nt("
+      },
+      {
+        "line": 1386,
+        "text": "def _c500_packed_subtiles("
+      },
+      {
+        "line": 1455,
+        "text": "def _c500_packed_gate_up("
+      },
+      {
+        "line": 1526,
+        "text": "def _c500_quantize_rows(x, output, scales, width: tl.constexpr, block: tl.constexpr):"
+      },
+      {
+        "line": 1539,
+        "text": "def _c500_native_int8("
+      }
+    ]
+  },
+  {
+    "path": "FlagGems/src/flag_gems/ops/sort.py",
+    "sha256": "afe21781f95593be21469541d15e7b9b2f8b3ea80506ab066eebc593316dd876",
+    "symbols": [
+      {
+        "line": 29,
+        "text": "def unwrap_if_constexpr(o):"
+      },
+      {
+        "line": 34,
+        "text": "def get_int_t(num_bits: tl.constexpr, signed: tl.constexpr) -> tl.dtype:"
+      },
+      {
+        "line": 41,
+        "text": "def one_zeros(num_bits: tl.constexpr) -> int:"
+      },
+      {
+        "line": 47,
+        "text": "def zero_ones(num_bits: tl.constexpr) -> int:"
+      },
+      {
+        "line": 53,
+        "text": "def uint_to_uint(x, descending: tl.constexpr = False):"
+      },
+      {
+        "line": 59,
+        "text": "def int_to_uint(x, descending: tl.constexpr = False):"
+      },
+      {
+        "line": 77,
+        "text": "def floating_to_uint(x, descending: tl.constexpr = False):"
+      },
+      {
+        "line": 101,
+        "text": "def convert_to_uint_preverse_order(x: tl.tensor, descending: tl.constexpr = False):"
+      },
+      {
+        "line": 112,
+        "text": "def compute_global_hist_kernel("
+      },
+      {
+        "line": 160,
+        "text": "def sweep("
+      },
+      {
+        "line": 259,
+        "text": "def radix_sort(arr, k_bits=8, descending=False):"
+      },
+      {
+        "line": 346,
+        "text": "def sort_kernel("
+      },
+      {
+        "line": 378,
+        "text": "def sort(inp, dim=-1, descending=False):"
+      },
+      {
+        "line": 384,
+        "text": "def sort_stable(inp, *, stable, dim=-1, descending=False):"
+      },
+      {
+        "line": 410,
+        "text": "def d1_check_fp32_kernel(arr_ptr, invalid_ptr, N, BLOCK: tl.constexpr):"
+      },
+      {
+        "line": 421,
+        "text": "def compute_d1_global_hist_kernel("
+      },
+      {
+        "line": 472,
+        "text": "def sweep_d1("
+      },
+      {
+        "line": 573,
+        "text": "def radix_sort_d1(arr, invalid, k_bits=4, descending=False):"
+      },
+      {
+        "line": 659,
+        "text": "def d1_can_sort(inp, dim):"
+      },
+      {
+        "line": 676,
+        "text": "def d1_invalid_flag(inp):"
+      },
+      {
+        "line": 688,
+        "text": "def sort_stable(inp, *, stable, dim=-1, descending=False):"
+      }
+    ]
+  },
+  {
+    "path": "vllm-plugin-FL/vllm_fl/dispatch/backends/vendor/metax/patches/__init__.py",
+    "sha256": "f60273b2d8bf0f2934b66082e378b9384432a94b9ac793d3e928eb7cae89ca26",
+    "symbols": [
+      {
+        "line": 73,
+        "text": "def _blocked_linear(x: torch.Tensor, weight: torch.Tensor, packed: torch.Tensor | None) -> torch.Tensor:"
+      },
+      {
+        "line": 80,
+        "text": "if m < 1024 or packed is None:"
+      },
+      {
+        "line": 128,
+        "text": "def _fake_blocked_linear(x, weight, packed):"
+      },
+      {
+        "line": 132,
+        "text": "def _create_with_packed_buffer(self, layer, *args, **kwargs):"
+      },
+      {
+        "line": 140,
+        "text": "def _load_with_packed_bf16(self, layer):"
+      },
+      {
+        "line": 173,
+        "text": "def _apply_with_packed_bf16(self, layer, x, bias=None):"
+      },
+      {
+        "line": 200,
+        "text": "def _packed_gate_up(x: torch.Tensor, weight: torch.Tensor, packed: torch.Tensor) -> torch.Tensor:"
+      },
+      {
+        "line": 206,
+        "text": "if m < 1024:"
+      },
+      {
+        "line": 228,
+        "text": "def _fake_packed_gate_up(x, weight, packed):"
+      },
+      {
+        "line": 232,
+        "text": "def _llama_mlp_with_packed_gate_up(self, x):"
+      },
+      {
+        "line": 267,
+        "text": "def _int8_ffn_linear("
+      },
+      {
+        "line": 273,
+        "text": "if m < 1024:"
+      },
+      {
+        "line": 297,
+        "text": "def _fake_int8_ffn_linear(x, weight, packed, scale, fuse_gate_up):"
+      }
+    ]
+  },
+  {
+    "path": "vllm-plugin-FL/vllm_fl/dispatch/backends/vendor/metax/patches/topk_topp_sampler.py",
+    "sha256": "98d1eb932789f54d3457633a181cf7d365e6b7cbc06a6b114ca8ceb715d1c134",
+    "symbols": [
+      {
+        "line": 26,
+        "text": "def _fp32_to_u32_ord(x):"
+      },
+      {
+        "line": 34,
+        "text": "def _radix_select_top_p_kernel("
+      },
+      {
+        "line": 181,
+        "text": "def _div_argmax_stage1_kernel("
+      },
+      {
+        "line": 229,
+        "text": "def _div_argmax_stage2_kernel("
+      },
+      {
+        "line": 250,
+        "text": "def _can_use_radix_top_p("
+      },
+      {
+        "line": 269,
+        "text": "def _apply_top_p_radix_select(logits: torch.Tensor, p: torch.Tensor) -> torch.Tensor:"
+      },
+      {
+        "line": 282,
+        "text": "def _apply_top_k_top_p_metax("
+      },
+      {
+        "line": 292,
+        "text": "def _can_use_fused_sample_with_exp(probs: torch.Tensor, q: torch.Tensor) -> bool:"
+      },
+      {
+        "line": 307,
+        "text": "def _sample_with_exponential_noise_metax("
+      }
+    ]
+  },
+  {
+    "path": "vllm-plugin-FL/vllm_fl/dispatch/backends/vendor/metax/impl/attention/flash_attn.py",
+    "sha256": "5ac7250382296ee2a2bb4436ceb2304554189ec05d4da6f976fd1d3ea9a1a03d",
+    "symbols": [
+      {
+        "line": 81,
+        "text": "class MacaFlashAttentionBackend(AttentionBackend):"
+      },
+      {
+        "line": 206,
+        "text": "class FlashAttentionMetadata:"
+      },
+      {
+        "line": 259,
+        "text": "def _get_sliding_window_configs("
+      },
+      {
+        "line": 271,
+        "text": "class FlashAttentionMetadataBuilder(AttentionMetadataBuilder[FlashAttentionMetadata]):"
+      },
+      {
+        "line": 621,
+        "text": "class FlashAttentionImpl(AttentionImpl):"
+      },
+      {
+        "line": 1128,
+        "text": "def use_cascade_attention("
+      },
+      {
+        "line": 1206,
+        "text": "def cascade_attention("
+      }
+    ]
+  }
+]

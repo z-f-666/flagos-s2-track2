@@ -1,0 +1,9 @@
+afe21781f95593be21469541d15e7b9b2f8b3ea80506ab066eebc593316dd876  FlagGems/src/flag_gems/ops/sort.py
+329a1bba88b4103dbf92539b41394269983bf85812566ec4a843d633b1747f80  FlagGems/src/flag_gems/runtime/backend/_metax/ops/mm.py
+1ca011486c1127f1e4b9c1b815cb83fb8e31026c45a2dc6f82835fc96df32fe4  vllm-plugin-FL/vllm_fl/dispatch/backends/flaggems/flaggems.py
+5ac7250382296ee2a2bb4436ceb2304554189ec05d4da6f976fd1d3ea9a1a03d  vllm-plugin-FL/vllm_fl/dispatch/backends/vendor/metax/impl/attention/flash_attn.py
+f60273b2d8bf0f2934b66082e378b9384432a94b9ac793d3e928eb7cae89ca26  vllm-plugin-FL/vllm_fl/dispatch/backends/vendor/metax/patches/__init__.py
+98d1eb932789f54d3457633a181cf7d365e6b7cbc06a6b114ca8ceb715d1c134  vllm-plugin-FL/vllm_fl/dispatch/backends/vendor/metax/patches/topk_topp_sampler.py
+c76fbcc4cca4ae81bf7a8311af7106de801e1d7495c8502803f9074fa540c0b0  vllm-plugin-FL/vllm_fl/dispatch/config/metax.yaml
+36e194aa1c19a09d5861597958691d79271f5f750ac44bc67d943d7807c5523b  vllm-plugin-FL/vllm_fl/ops/prefill_attention.py
+dc43620792b938b4cda4e92981bc6bf4ae5f63af6729ae4a0df1678801c35bce  vllm-plugin-FL/vllm_fl/ops/prefill_gqa_kernel.py
