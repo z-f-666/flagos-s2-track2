@@ -51,7 +51,7 @@ def benchmarks():
         for device, version in [("tianshu", "repeat"), ("c500", "final")]:
             base = rates[device, "baseline", length]
             end = rates[device, version, length]
-            print(f"{device} {label} historical: {base:.2f} -> {end:.2f} ({end/base:.2f}x)")
+            print(f"{device} {label} vs baseline: {base:.2f} -> {end:.2f} ({end/base:.2f}x)")
         chart = read("../notes/figure-recompute.json")
         check(len(chart) == 5, "Expected five configurations")
         for variant, point in zip("ABCDE", chart):

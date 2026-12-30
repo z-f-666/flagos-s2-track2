@@ -104,7 +104,7 @@ def main():
     sys.path.insert(0, str(args.source.resolve()))
     from flag_gems.runtime.backend._metax.ops.mm import _c500_quantize_rows
 
-    torch.manual_seed(20261118)
+    torch.manual_seed(0x13528fe)
     records = []
     with torch.inference_mode():
         for width in (2048, 6144):
